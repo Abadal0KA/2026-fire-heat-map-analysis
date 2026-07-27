@@ -1,4 +1,4 @@
-# Global Wildfire Monitoring & Risk Model
+# Global Wildfire Monitoring & Risk Model for 2026
 
 A complete pipeline: live satellite fire data -> analysis -> visualization -> a
 grid-based wildfire **risk model** (predicts where fires are likely, not just
